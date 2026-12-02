@@ -1,0 +1,21 @@
+.gitignore
+  s_9c499b54849047::t_69dc8b036102b9 1-2
+Gemfile
+  s_9c499b54849047::t_e98868b6d4fe1b 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a8b501dac5ed38c90cd1569b327694cf85b72ff9",
+  "prompts": {},
+  "sessions": {
+    "s_9c499b54849047": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2a073df2-64fa-431b-b548-6ab63c88f18a",
+        "model": "headless"
+      },
+      "human_author": "Carson <carsonspriggs6@gmail.com>"
+    }
+  }
+}
