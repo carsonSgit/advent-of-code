@@ -1,0 +1,14 @@
+README.md
+  h_9249667e383d89 15-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1cc720cc1648286f31a05c2dabf2fcba7df0b1aa",
+  "prompts": {},
+  "humans": {
+    "h_9249667e383d89": {
+      "author": "Carson <carsonspriggs6@gmail.com>"
+    }
+  }
+}
