@@ -12,11 +12,8 @@
   <p>Solutions for the annual <strong>Advent of Code</strong> <a href="https://adventofcode.com/">(Website)</a> challenges</p>
 </div>
 <div align="center">
-  <img 
-    src="./2025/calendar_progress/day6.png"
+  <img
+    src="./2026/advent_progress/day1.png"
     style="height:500px; border-radius:12px;"
   />
 </div>
-
-
-
