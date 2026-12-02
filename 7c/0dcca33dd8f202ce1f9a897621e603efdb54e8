@@ -1,0 +1,19 @@
+Gemfile.lock
+  s_9c499b54849047::t_c6188ef7bb16a2 1-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7c0dcca33dd8f202ce1f9a897621e603efdb54e8",
+  "prompts": {},
+  "sessions": {
+    "s_9c499b54849047": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2a073df2-64fa-431b-b548-6ab63c88f18a",
+        "model": "headless"
+      },
+      "human_author": "Carson <carsonspriggs6@gmail.com>"
+    }
+  }
+}
