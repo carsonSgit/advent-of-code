@@ -1,0 +1,19 @@
+2026/day1/puzzle.md
+  s_9c499b54849047::t_dd6b2aacae4679 1-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6148b2cc1e294b056d68c2499549fac26132731e",
+  "prompts": {},
+  "sessions": {
+    "s_9c499b54849047": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2a073df2-64fa-431b-b548-6ab63c88f18a",
+        "model": "headless"
+      },
+      "human_author": "Carson <carsonspriggs6@gmail.com>"
+    }
+  }
+}
