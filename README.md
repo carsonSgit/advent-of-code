@@ -13,7 +13,7 @@
 </div>
 <div align="center">
   <img
-    src="./2026/advent_progress/day1.png"
+    src="./2026/advent_progress/day2.png"
     style="height:500px; border-radius:12px;"
   />
 </div>
