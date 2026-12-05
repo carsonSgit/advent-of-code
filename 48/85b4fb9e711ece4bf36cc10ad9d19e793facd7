@@ -1,0 +1,29 @@
+.vscode/settings.json
+  s_9c499b54849047::t_913018eeba5149 1-7
+2026/day2/notes.md
+  s_8e69e6bbd847d5::t_d134175b084b51 1-26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4885b4fb9e711ece4bf36cc10ad9d19e793facd7",
+  "prompts": {},
+  "sessions": {
+    "s_8e69e6bbd847d5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d0a67229-1fa5-4fc8-bd97-558e1088ff5f",
+        "model": "unknown"
+      },
+      "human_author": "Carson <carsonspriggs6@gmail.com>"
+    },
+    "s_9c499b54849047": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2a073df2-64fa-431b-b548-6ab63c88f18a",
+        "model": "headless"
+      },
+      "human_author": "Carson <carsonspriggs6@gmail.com>"
+    }
+  }
+}
